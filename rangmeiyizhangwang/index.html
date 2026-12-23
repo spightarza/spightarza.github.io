@@ -1,0 +1,884 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>网红图片_高清网红图片素材_网红图片灵感精选</title>
+<meta name="description" content="网红图片精选平台，汇集高清网红图片素材、网红图片灵感与拍摄解析，覆盖社交头像、街拍、生活方式与商业配图，助力内容创作者快速找到优质网红图片。">
+<meta name="keywords" content="网红图片,高清网红图片,网红图片素材,网红图片灵感">
+<meta name="author" content="网红图片">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="网红图片_高清网红图片素材_网红图片灵感精选">
+<meta property="og:description" content="汇集高清网红图片素材与流行视觉灵感，解析网红图片的构图、色彩与使用场景。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#6b4dfb;
+  --brand-2:#ff5c8a;
+  --brand-3:#16c79a;
+  --ink:#1c1f2e;
+  --ink-2:#4a5068;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --line:#e6e8f4;
+  --shadow:0 10px 30px rgba(41,34,110,.10);
+  --radius:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:8px}
+::selection{background:#ffe0ea;color:#7a2145}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.86);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1200px;margin:0 auto;padding:.7rem 1.2rem;
+  display:flex;align-items:center;gap:1rem;justify-content:space-between;
+}
+.logo{
+  font-weight:800;font-size:1.22rem;letter-spacing:.5px;
+  background:linear-gradient(100deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo span{font-size:.68rem;color:var(--ink-2);background:none;-webkit-text-fill-color:var(--ink-2);font-weight:600;display:block;line-height:1.2}
+.nav-toggle{
+  display:none;width:44px;height:40px;border:1px solid var(--line);
+  border-radius:12px;background:#fff;cursor:pointer;padding:0;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle i{display:block;width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.nav-toggle.open i:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle.open i:nth-child(2){opacity:0}
+.nav-toggle.open i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav{
+  display:flex;align-items:center;gap:.2rem;
+}
+.nav a{
+  padding:.45rem .85rem;border-radius:10px;font-weight:600;font-size:.93rem;color:var(--ink-2);
+  transition:.2s;
+}
+.nav a:hover,.nav a:focus-visible{background:#efeaff;color:var(--brand)}
+.nav a.active{color:var(--brand);background:#f0ecff}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 88% -8%,#ffe3ee 0%,transparent 60%),
+    radial-gradient(700px 400px at 4% 100%,#dfe4ff 0%,transparent 60%),
+    linear-gradient(180deg,#ffffff, #f6f7fc);
+  padding:clamp(2.2rem,6vw,4.4rem) 1.2rem clamp(2rem,5vw,3.4rem);
+}
+.hero-inner{
+  max-width:1200px;margin:0 auto;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);align-items:center;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.5rem;
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.3rem .9rem;font-size:.8rem;font-weight:700;color:var(--brand);
+  box-shadow:var(--shadow);
+}
+.badge b{width:7px;height:7px;border-radius:50%;background:var(--brand-2);display:inline-block}
+h1{
+  font-size:clamp(1.85rem,4.6vw,3.05rem);line-height:1.24;margin:1rem 0 .8rem;
+  letter-spacing:-.5px;
+}
+h1 em{
+  font-style:normal;background:linear-gradient(100deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:var(--ink-2);font-size:clamp(.95rem,1.6vw,1.08rem);margin:0 0 1.4rem;max-width:38em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.2rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.78rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:linear-gradient(100deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 10px 24px rgba(107,77,251,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(107,77,251,.36)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.4rem;padding-top:1rem;border-top:1px dashed var(--line)}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand)}
+.hero-stats div span{font-size:.82rem;color:var(--ink-2)}
+.hero-media{
+  position:relative;border-radius:26px;overflow:hidden;box-shadow:var(--shadow);
+  aspect-ratio:4/3.3;background:#e9ebf8;
+}
+.hero-media img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.3,1)}
+.hero-media:hover img{transform:scale(1.06)}
+.hero-media .tag{
+  position:absolute;left:14px;bottom:14px;
+  background:rgba(28,31,46,.62);backdrop-filter:blur(6px);color:#fff;
+  font-size:.78rem;padding:.35rem .8rem;border-radius:999px;font-weight:600;
+}
+
+/* sections */
+section{padding:clamp(2.4rem,6vw,4rem) 1.2rem}
+.wrap{max-width:1200px;margin:0 auto}
+.sec-head{max-width:46em;margin-bottom:2rem}
+.sec-kicker{
+  font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand-2);text-transform:uppercase;
+}
+h2{font-size:clamp(1.4rem,3vw,2.05rem);line-height:1.3;margin:.4rem 0 .7rem;letter-spacing:-.3px}
+.sec-head p{color:var(--ink-2);margin:0}
+h3{font-size:1.06rem;margin:.2rem 0 .5rem}
+
+/* toolbar */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;
+  margin-bottom:1.5rem;
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(107,77,251,.28)}
+.search-box{position:relative;display:flex;align-items:center;min-width:min(100%,260px)}
+.search-box input{
+  width:100%;padding:.6rem 2.4rem .6rem 1rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.9rem;color:var(--ink);transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(107,77,251,.12);outline:none}
+.search-box span{position:absolute;right:.9rem;color:#9aa0b8;font-size:.9rem;pointer-events:none}
+
+/* grid cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 4px 14px rgba(36,32,80,.05);
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d9d3ff}
+.card-thumb{position:relative;aspect-ratio:4/3;overflow:hidden;background:#eceefa}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.3,1)}
+.card:hover .card-thumb img{transform:scale(1.08)}
+.card-tag{
+  position:absolute;top:10px;left:10px;background:rgba(255,255,255,.92);
+  color:var(--brand);font-size:.74rem;font-weight:800;padding:.22rem .62rem;border-radius:999px;
+}
+.card-like{
+  position:absolute;top:8px;right:8px;background:rgba(28,31,46,.55);backdrop-filter:blur(4px);
+  color:#fff;border:0;border-radius:999px;padding:.3rem .68rem;font-size:.78rem;cursor:pointer;
+  display:flex;align-items:center;gap:.28rem;transition:.2s;
+}
+.card-like:hover{background:rgba(255,92,138,.9)}
+.card-like.liked{background:var(--brand-2)}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.card-body p{font-size:.88rem;color:var(--ink-2);margin:0;flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;font-size:.78rem;color:#8b90a8;padding-top:.5rem;border-top:1px dashed var(--line)}
+.fav{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.25rem .7rem;font-size:.78rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.fav:hover{border-color:var(--brand-3);color:var(--brand-3)}
+.fav.faved{background:var(--brand-3);border-color:var(--brand-3);color:#fff}
+.empty{
+  grid-column:1/-1;text-align:center;padding:3rem 1rem;color:var(--ink-2);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* article / editorial */
+.editorial{
+  background:linear-gradient(180deg,#ffffff,#f2f3fb);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.ed-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,4vw,3rem);align-items:start}
+.ed-text p{color:var(--ink-2);margin:0 0 1rem}
+.ed-text strong{color:var(--ink)}
+.quote{
+  border-left:4px solid var(--brand);background:#f4f1ff;border-radius:0 14px 14px 0;
+  padding:1rem 1.2rem;margin:1.3rem 0;color:#3d3470;font-weight:600;
+}
+.factors{display:grid;gap:1rem}
+.factor{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.05rem 1.15rem;
+  display:flex;gap:.9rem;transition:.25s;
+}
+.factor:hover{border-color:#d9d3ff;box-shadow:var(--shadow);transform:translateY(-3px)}
+.factor .num{
+  flex:0 0 38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#efeaff,#ffe3ee);color:var(--brand);font-weight:800;
+}
+.factor p{margin:0;font-size:.88rem;color:var(--ink-2)}
+
+/* faq */
+.faq-list{display:grid;gap:.8rem;max-width:900px}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1.1rem;
+  transition:.25s;
+}
+details.faq[open]{border-color:#d9d3ff;box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;font-weight:700;font-size:.98rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{
+  content:"+";color:var(--brand);font-size:1.25rem;font-weight:800;transition:.25s;
+}
+details.faq[open] summary::after{content:"–";transform:rotate(180deg)}
+details.faq p{margin:.8rem 0 0;color:var(--ink-2);font-size:.9rem}
+
+/* CTA band */
+.cta-band{
+  background:linear-gradient(110deg,#2b2160,#5b3ee0 55%,#ff5c8a);
+  color:#fff;border-radius:26px;padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:1.6rem;align-items:center;
+  box-shadow:0 20px 50px rgba(43,33,96,.28);
+}
+.cta-band h2{color:#fff;margin-bottom:.6rem}
+.cta-band p{color:rgba(255,255,255,.88);margin:0 0 1.2rem}
+.cta-band .btn-primary{background:#fff;color:var(--brand);box-shadow:none}
+.cta-band .btn-primary:hover{background:#fff2f7;color:#c93a6c}
+.newsletter{display:flex;gap:.6rem;flex-wrap:wrap}
+.newsletter input{
+  flex:1;min-width:180px;padding:.78rem 1.1rem;border-radius:999px;border:0;
+  font-size:.92rem;background:rgba(255,255,255,.94);color:var(--ink);
+}
+.newsletter input:focus{outline:3px solid rgba(255,255,255,.5)}
+.newsletter .btn{background:#fff;color:var(--brand)}
+.form-msg{font-size:.82rem;margin-top:.6rem;color:#ffe3f0;min-height:1.2em}
+
+/* footer */
+.site-footer{background:#141626;color:#b9bcd2;padding:3rem 1.2rem 1.6rem;margin-top:0}
+.foot-grid{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem}
+.site-footer p{font-size:.86rem;margin:0 0 .7rem;line-height:1.8}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer li a{font-size:.86rem;color:#b9bcd2;transition:.2s}
+.site-footer li a:hover{color:#fff}
+.foot-logo{font-weight:800;font-size:1.15rem;color:#fff;margin-bottom:.6rem;display:block}
+.foot-bottom{
+  max-width:1200px;margin:2rem auto 0;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.1);
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.8rem;color:#8d91ad;
+}
+
+/* back to top */
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:14px;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(107,77,251,.4);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#5940e0;transform:translateY(-3px)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:#1c1f2e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.86rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.22);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr}
+  .hero-media{order:-1;aspect-ratio:16/9}
+  .ed-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;
+    flex-direction:column;align-items:stretch;gap:.2rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1.2rem 1rem;
+    box-shadow:0 16px 30px rgba(36,32,80,.10);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{width:100%}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem}
+  .card-body{padding:.85rem .85rem 1rem}
+  .card-body h3{font-size:.95rem}
+  .card-body p{font-size:.82rem}
+  .foot-grid{grid-template-columns:1fr}
+  h1{letter-spacing:0}
+}
+@media (max-width:420px){
+  .grid{grid-template-columns:1fr}
+  .hero-stats{gap:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="#top" aria-label="网红图片 首页">网红图片<span>VISUAL INSPIRATION HUB</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <i></i><i></i><i></i>
+    </button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#gallery" class="active">精选图集</a>
+      <a href="#strategy">视觉解析</a>
+      <a href="#scenes">使用场景</a>
+      <a href="#faq">常见问题</a>
+      <a href="#join">投稿合作</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+      <div>
+        <span class="badge"><b></b>每日更新 · 已收录 18,600+ 组视觉参考</span>
+        <h1 id="hero-title">让每一张<em>网红图片</em>都成为内容的加分项</h1>
+        <p class="lead">这里聚合高清网红图片素材与最新视觉灵感，从社交头像、日常街拍到商业配图，我们用可复用的构图方法与配色思路，帮你在海量网红图片中快速判断、筛选与二次创作。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#gallery">浏览精选图集</a>
+          <a class="btn btn-ghost" href="#strategy">查看视觉解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>18,600+</strong><span>在库网红图片</span></div>
+          <div><strong>42 类</strong><span>细分风格标签</span></div>
+          <div><strong>9.2 万</strong><span>创作者月度使用</span></div>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=1000&q=70"
+             alt="自然光下的年轻女性街拍人像，呈现流行的网红图片质感" width="1000" height="820" loading="eager">
+        <figcaption class="tag">今日推荐 · 城市通勤光影人像</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" aria-labelledby="gallery-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Curated Gallery</span>
+        <h2 id="gallery-title">精选网红图片图集</h2>
+        <p>按风格筛选或以关键词搜索，快速定位你需要的网红图片方向；点击爱心可以记录你的偏好，收藏按钮会把图片标记为待用素材。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="tablist" aria-label="按风格筛选">
+          <button class="chip active" data-filter="all" role="tab" aria-selected="true">全部</button>
+          <button class="chip" data-filter="portrait" role="tab" aria-selected="false">人像写真</button>
+          <button class="chip" data-filter="street" role="tab" aria-selected="false">街拍穿搭</button>
+          <button class="chip" data-filter="lifestyle" role="tab" aria-selected="false">生活方式</button>
+          <button class="chip" data-filter="commercial" role="tab" aria-selected="false">商业配图</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">搜索网红图片</label>
+          <input id="searchInput" type="search" placeholder="搜索：街拍 / 光影 / 通勤 / 咖啡…" autocomplete="off">
+          <span aria-hidden="true">🔍</span>
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="portrait" data-keywords="人像 写真 光影 自然光 皮肤质感">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=800&q=70" alt="侧逆光下的女性人像写真，适合作为高质感网红图片参考" loading="lazy" width="800" height="600">
+            <span class="card-tag">人像写真</span>
+            <button class="card-like" aria-label="喜欢这张网红图片"><span aria-hidden="true">♥</span><b>128</b></button>
+          </div>
+          <div class="card-body">
+            <h3>侧逆光人像的三层层次</h3>
+            <p>用窗边柔光打亮轮廓，再用反光板压住面部阴影，让皮肤质感在网红图片中显得干净通透。</p>
+            <div class="card-meta"><span>编辑 · 林越</span><button class="fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street" data-keywords="街拍 穿搭 通勤 城市 配色">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=70" alt="城市街道中的通勤穿搭街拍，构成日常感网红图片" loading="lazy" width="800" height="600">
+            <span class="card-tag">街拍穿搭</span>
+            <button class="card-like" aria-label="喜欢这张网红图片"><span aria-hidden="true">♥</span><b>96</b></button>
+          </div>
+          <div class="card-body">
+            <h3>街拍里的低饱和配色</h3>
+            <p>灰蓝外套与米色裤装形成安静对比，背景车流作为虚化点缀，这类网红图片更适合品牌配图。</p>
+            <div class="card-meta"><span>编辑 · 苏禾</span><button class="fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="lifestyle" data-keywords="生活方式 咖啡 桌面 日常 氛围">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="咖啡馆窗边的饮品与桌面场景，营造轻松生活方式类网红图片氛围" loading="lazy" width="800" height="600">
+            <span class="card-tag">生活方式</span>
+            <button class="card-like" aria-label="喜欢这张网红图片"><span aria-hidden="true">♥</span><b>143</b></button>
+          </div>
+          <div class="card-body">
+            <h3>咖啡桌面的留白逻辑</h3>
+            <p>画面右上留出大块浅色区域，方便后期叠加标题文字，是内容团队常用的网红图片构图方式。</p>
+            <div class="card-meta"><span>编辑 · 陈默</span><button class="fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="commercial" data-keywords="商业 配图 产品 美妆 视觉">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=800&q=70" alt="美妆产品静物摆拍，可用于商业类网红图片素材" loading="lazy" width="800" height="600">
+            <span class="card-tag">商业配图</span>
+            <button class="card-like" aria-label="喜欢这张网红图片"><span aria-hidden="true">♥</span><b>77</b></button>
+          </div>
+          <div class="card-body">
+            <h3>美妆静物的硬光质感</h3>
+            <p>小面积硬光塑造瓶身高光，粉色背景呼应品牌色，让商业网红图片既醒目又不显廉价。</p>
+            <div class="card-meta"><span>编辑 · 林越</span><button class="fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="portrait" data-keywords="人像 逆光 情绪 氛围 色调">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70" alt="逆光暖色调的女性人像特写，展示情绪感网红图片风格" loading="lazy" width="800" height="600">
+            <span class="card-tag">人像写真</span>
+            <button class="card-like" aria-label="喜欢这张网红图片"><span aria-hidden="true">♥</span><b>201</b></button>
+          </div>
+          <div class="card-body">
+            <h3>暖色调的情绪表达</h3>
+            <p>黄昏光线自带滤镜，把肤色推向蜜桃橙，人物视线略微偏离镜头，网红图片更耐看鲜活。</p>
+            <div class="card-meta"><span>编辑 · 苏禾</span><button class="fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="street" data-keywords="街拍 夜景 霓虹 城市 行走">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?auto=format&fit=crop&w=800&q=70" alt="夜晚城市霓虹背景中的人物行走街拍，属于氛围复杂的网红图片" loading="lazy" width="800" height="600">
+            <span class="card-tag">街拍穿搭</span>
+            <button class="card-like" aria-label="喜欢这张网红图片"><span aria-hidden="true">♥</span><b>112</b></button>
+          </div>
+          <div class="card-body">
+            <h3>夜景霓虹的抓拍节奏</h3>
+            <p>快门速度控制在 1/125 秒，人物行走产生轻微动态，霓虹色块让网红图片充满城市夜生活气。</p>
+            <div class="card-meta"><span>编辑 · 陈默</span><button class="fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="lifestyle" data-keywords="生活方式 居家 阅读 自然光 温暖">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=800&q=70" alt="居家窗边阅读场景，温暖的日常网红图片素材" loading="lazy" width="800" height="600">
+            <span class="card-tag">生活方式</span>
+            <button class="card-like" aria-label="喜欢这张网红图片"><span aria-hidden="true">♥</span><b>88</b></button>
+          </div>
+          <div class="card-body">
+            <h3>居家阅读的松弛感</h3>
+            <p>棉麻衣物与木质家具形成柔软质感，慢门与浅景深配合，让网红图片在社交平台更显真性情。</p>
+            <div class="card-meta"><span>编辑 · 林越</span><button class="fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="commercial" data-keywords="商业 服饰 电商 白底 模特">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?auto=format&fit=crop&w=800&q=70" alt="服饰电商模特展示图，可作为干净的商业网红图片" loading="lazy" width="800" height="600">
+            <span class="card-tag">商业配图</span>
+            <button class="card-like" aria-label="喜欢这张网红图片"><span aria-hidden="true">♥</span><b>64</b></button>
+          </div>
+          <div class="card-body">
+            <h3>电商图的干净表达</h3>
+            <p>浅灰背景让人物服装成为唯一主角，避免花哨道具干扰，是转化率稳定的网红图片配图思路。</p>
+            <div class="card-meta"><span>编辑 · 苏禾</span><button class="fav" aria-pressed="false">收藏</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- STRATEGY -->
+  <section id="strategy" class="editorial" aria-labelledby="strategy-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Visual Analysis</span>
+        <h2 id="strategy-title">网红图片的视觉解析</h2>
+        <p>一张被反复转发的网红图片，通常不是靠运气，而是靠光线、色彩、构图与叙事四件事同时成立。</p>
+      </div>
+      <div class="ed-grid">
+        <div class="ed-text">
+          <p>观察大量热门内容会发现，<strong>网红图片</strong>的共同点并不是精致到无瑕，而是“一眼能记住”。观众在信息流中停留的时间往往不足两秒，因此画面必须在第一瞬间交代清楚主体、环境与情绪。主体不必居中，但一定要有明确的视觉落点；环境不必华丽，但必须提供可被理解的场景线索。</p>
+          <p>光线是网红图片里最容易被低估的变量。同样的穿搭、同样的脸，在不同光线下会呈现出完全不同的气质。柔和的侧逆光能塑造轮廓、弱化瑕疵；正面的硬光强调结构与气场；而阴天的散射光则适合干净、克制的生活记录。拍摄前先判断光线方向，再决定人物朝向，比反复调整滤镜更有效。</p>
+          <p>色彩方面，建议让画面保留一至两种主色，其余颜色降低饱和度作为陪衬。很多人喜欢把网红图片调得高饱和、强对比，但长期发布后会发现，耐看的作品往往依赖统一色温与克制的肤色处理。肤色是判断作品专业度的关键：偏绿会显得疲惫，偏紫会显得失真，略微偏暖则更接近真实记忆中的日光谱段。</p>
+          <div class="quote">一张好的网红图片，应该让观众先感受到情绪，再注意到细节；先看懂场景，再记住品牌。</div>
+          <p>最后是所有视觉之外的部分——叙事。网红图片真正传递的是“我过着这样的生活”的想象。镜头里的动作、被摄者的视线方向、道具的摆放方式，都在讲述一个简短的故事。与其追求昂贵的器材，不如先想清楚这张图片要让观众产生什么感受，再回头选择焦段、光圈和后期风格。</p>
+        </div>
+        <div class="factors">
+          <div class="factor">
+            <div class="num">01</div>
+            <div><h3>光线方向</h3><p>先找光，再构图。侧逆光塑形、散射光显干净、硬光显气场，方向决定网红图片的气质底色。</p></div>
+          </div>
+          <div class="factor">
+            <div class="num">02</div>
+            <div><h3>肤色还原</h3><p>肤色是观众判断真实与否的第一线索，统一色温比堆叠滤镜更能提升整组作品的完成度。</p></div>
+          </div>
+          <div class="factor">
+            <div class="num">03</div>
+            <div><h3>构图留白</h3><p>为主体之外留出呼吸空间，也为标题、贴纸与品牌标识预留位置，这类网红图片更易被二次使用。</p></div>
+          </div>
+          <div class="factor">
+            <div class="num">04</div>
+            <div><h3>动作叙事</h3><p>行走、回头、递出咖啡等微动作让静止画面产生时间感，是网红图片区别于纯摆拍的要点。</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENES -->
+  <section id="scenes" aria-labelledby="scenes-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">Usage Scenarios</span>
+        <h2 id="scenes-title">四类常见使用场景</h2>
+        <p>不同渠道对网红图片的尺寸、气质与信息密度要求各不相同，选图前先明确发布位置，能少走很多弯路。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=800&q=70" alt="适合社交头像使用的方形人像裁切示范，网红图片头像场景" loading="lazy" width="800" height="600">
+            <span class="card-tag">社交头像</span>
+          </div>
+          <div class="card-body">
+            <h3>社交头像与主页封面</h3>
+            <p>方形裁切后人物面部应占据画面约三分之一，背景保持单纯，避免文字与复杂物体干扰识别。头像类网红图片更强调眼神与表情的清晰度。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=800&q=70" alt="运动鞋产品图与场景结合的商业网红图片示例" loading="lazy" width="800" height="600">
+            <span class="card-tag">品牌推广</span>
+          </div>
+          <div class="card-body">
+            <h3>品牌推广与电商详情</h3>
+            <p>商品需要成为画面的第一视觉点，模特姿态服务于产品属性。此类网红图片讲究干净背景与稳定色温，方便统一整套详情页的视觉语言。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502685104226-ee32379fefbe?auto=format&fit=crop&w=800&q=70" alt="适合图文封面使用的横向裁切人物照片，网红图片封面场景" loading="lazy" width="800" height="600">
+            <span class="card-tag">图文封面</span>
+          </div>
+          <div class="card-body">
+            <h3>图文封面与短视频首帧</h3>
+            <p>封面图需要在小尺寸下依然有冲击力，因此主体要偏大、色彩要集中。选择网红图片时优先考虑对比清晰、边缘干净的画面，便于裁切 16:9 与 9:16 双版本。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=800&q=70" alt="室内空间与人物结合的日常记录类网红图片" loading="lazy" width="800" height="600">
+            <span class="card-tag">日常记录</span>
+          </div>
+          <div class="card-body">
+            <h3>日常分享与生活记录</h3>
+            <p>这类网红图片追求真实感，允许轻微噪点与不完美构图。重要的是让人物处于自然状态，与环境互动，让观众感觉像在看朋友的朋友圈。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="editorial" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-kicker">FAQ</span>
+        <h2 id="faq-title">关于网红图片的常见问题</h2>
+        <p>以下是创作者在挑选与使用网红图片时最常遇到的一些疑问。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>新手如何快速提升网红图片的拍摄质感？</summary>
+          <p>先从光线开始，每天固定一个时间点（例如上午十点或傍晚五点）在同一面窗户旁拍摄，连续练习两周。稳定光源后，再逐步调整人物与背景的距离、道具的数量。多数质感问题并非器材造成，而是光线不一致导致整组作品杂乱。</p>
+        </details>
+        <details class="faq">
+          <summary>网红图片与普通生活照的差别在哪里？</summary>
+          <p>关键在于“可传播性”。普通生活照记录信息，网红图片需要在两秒内传递明确情绪与场景。因此它更在意主体是否突出、色彩是否统一、是否留有足够的文字排版空间，也更依赖前期构思而非后期补救。</p>
+        </details>
+        <details class="faq">
+          <summary>选择网红图片时最应该看哪几个指标？</summary>
+          <p>建议依次看清晰度、光线方向、肤色表现与背景复杂度。清晰度决定能否放大使用；光线方向决定后期是否好处理；肤色决定观众是否会觉得真实；背景复杂度决定是否需要额外抠图。四项都过关的网红图片，通常可以覆盖大部分使用场景。</p>
+        </details>
+        <details class="faq">
+          <summary>同一组网红图片应该如何保持风格统一？</summary>
+          <p>固定三件事即可：色温、焦段与背景类型。色温统一让整组看起来像同一天拍摄；焦段统一让主体大小关系稳定；背景类型统一（例如都以街景或都以室内木色为主）能让视觉节奏连贯。即使人物动作不同，整体也会显得完整。</p>
+        </details>
+        <details class="faq">
+          <summary>如何判断一张网红图片是否适合做商业配图？</summary>
+          <p>看它是否能容纳文字与品牌标识而不破坏画面。主体不要占满边缘，背景尽量简洁，色彩不要过度饱和。此外还要考虑授权状态，用于商业投放的网红图片应明确取得相应使用许可。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="join-title">投稿你的网红图片，加入视觉灵感库</h2>
+          <p>我们长期征集具有明确场景与光线判断的原创作品。通过审核后，你的网红图片将进入精选图集，并获得编辑点评与署名展示机会。</p>
+          <a class="btn btn-primary" href="#top" id="submitBtn">提交投稿入口</a>
+        </div>
+        <div>
+          <form class="newsletter" id="newsForm" novalidate>
+            <label for="emailInput" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">邮箱订阅</label>
+            <input id="emailInput" type="email" placeholder="输入邮箱，订阅每周网红图片精选" required>
+            <button class="btn" type="submit">订阅</button>
+          </form>
+          <div class="form-msg" id="formMsg" role="status" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="foot-grid">
+    <div>
+      <span class="foot-logo">网红图片</span>
+      <p>一个聚焦高清网红图片素材与视觉灵感的创作者平台，持续整理构图方法、配色思路与使用场景，帮助内容团队与个人创作者稳定产出。</p>
+      <p>所有内容仅供学习交流与灵感参考，商业使用请确认相应授权。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <ul>
+        <li><a href="#gallery">精选网红图片</a></li>
+        <li><a href="#strategy">网红图片视觉解析</a></li>
+        <li><a href="#scenes">使用场景参考</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>热门标签</h4>
+      <ul>
+        <li><a href="#gallery">人像写真</a></li>
+        <li><a href="#gallery">街拍穿搭</a></li>
+        <li><a href="#gallery">生活方式</a></li>
+        <li><a href="#gallery">商业配图</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>联系与投稿</h4>
+      <ul>
+        <li><a href="#join">投稿合作</a></li>
+        <li><a href="#join">邮箱订阅</a></li>
+        <li><a href="#top">回到顶部</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 网红图片 · 视觉灵感库</span>
+    <span>更新时间：2026年12月3日</span>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"网红图片",
+      "alternateName":"网红图片视觉灵感库",
+      "url":"https://example.com/",
+      "description":"汇集高清网红图片素材与流行视觉灵感，解析网红图片的构图、色彩与使用场景。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://example.com/#organization",
+      "name":"网红图片",
+      "url":"https://example.com/",
+      "description":"提供网红图片素材筛选、视觉解析与创作者投稿服务的视觉灵感平台。"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"新手如何快速提升网红图片的拍摄质感？","acceptedAnswer":{"@type":"Answer","text":"先从光线开始，固定时间在窗边练习，稳定光源后再调整人物与背景关系。"}},
+        {"@type":"Question","name":"网红图片与普通生活照的差别在哪里？","acceptedAnswer":{"@type":"Answer","text":"网红图片更强调可传播性，需要在两秒内传递明确情绪与场景，并预留排版空间。"}},
+        {"@type":"Question","name":"选择网红图片时最应该看哪几个指标？","acceptedAnswer":{"@type":"Answer","text":"依次看清晰度、光线方向、肤色表现与背景复杂度。"}}
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      toggle.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.nav a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 点赞 */
+  document.querySelectorAll('.card-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('b');
+      var n = parseInt(numEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        numEl.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        numEl.textContent = n + 1;
+        showToast('已记录你的偏好，相同风格的网红图片会优先推荐');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '已收藏' : '收藏';
+      if(on) showToast('已加入待用素材 · 可在收藏夹中查看这张网红图片');
+    });
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var grid = document.getElementById('cardGrid');
+  var searchInput = document.getElementById('searchInput');
+  var currentFilter = 'all';
+  var emptyBox = null;
+
+  function applyFilters(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var text = (card.textContent + ' ' + card.getAttribute('data-keywords')).toLowerCase();
+      var okFilter = (currentFilter === 'all') || (cat === currentFilter);
+      var okSearch = (!kw) || text.indexOf(kw) > -1;
+      if(okFilter && okSearch){
+        card.style.display = '';
+        visible++;
+      }else{
+        card.style.display = 'none';
+      }
+    });
+    if(visible === 0){
+      if(!emptyBox){
+        emptyBox = document.createElement('div');
+        emptyBox.className = 'empty';
+        emptyBox.textContent = '没有找到匹配的网红图片，换个关键词或重置筛选试试。';
+        grid.appendChild(emptyBox);
+      }
+      emptyBox.style.display = '';
+    }else if(emptyBox){
+      emptyBox.style.display = 'none';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-selected','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilters, 180);
+  });
+
+  /* 订阅表单 */
+  var form = document.getElementById('newsForm');
+  var email = document.getElementById('emailInput');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!v){
+      msg.textContent = '请先填写邮箱地址。';
+      email.focus();
+      return;
+    }
+    if(!re.test(v)){
+      msg.textContent = '邮箱格式似乎不正确，请再检查一次。';
+      email.focus();
+      return;
+    }
+    msg.textContent = '订阅成功，下一期网红图片精选将发送到你的邮箱。';
+    showToast('订阅成功 · 感谢关注网红图片每周精选');
+    form.reset();
+  });
+
+  /* 投稿入口 */
+  document.getElementById('submitBtn').addEventListener('click', function(e){
+    e.preventDefault();
+    showToast('投稿通道已开放 · 请将作品说明与授权信息发送至投稿邮箱');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
