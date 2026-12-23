@@ -1,0 +1,1072 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>在线mt4免费_免费MT4模拟账户与在线图表交易平台</title>
+<meta name="description" content="在线mt4免费提供免下载网页版MT4体验，支持实时行情、模拟交易、技术指标与图表分析，新手可快速熟悉MT4操作，零成本进入外汇与黄金交易学习。">
+<meta name="keywords" content="在线mt4免费,免费MT4,MT4模拟账户,网页版MT4,MT4在线交易">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.example.com/">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2e7bb8;
+  --brand-3:#0f2f4a;
+  --accent:#e3a008;
+  --accent-2:#ffd166;
+  --ink:#1b2430;
+  --muted:#5d6b7a;
+  --line:#dfe6ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,45,74,.09);
+  --shadow-lg:0 14px 40px rgba(20,45,74,.16);
+  --maxw:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;scroll-padding-top:76px;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover{text-decoration:underline;}
+button{font-family:inherit;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.65rem 0;
+}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-weight:800;font-size:1.12rem;letter-spacing:.2px;color:var(--brand-3);
+  background:linear-gradient(120deg,#e9f2fb,#ffffff);
+  border:1px solid var(--line);border-radius:999px;padding:.34rem .85rem;
+}
+.logo .dot{
+  width:.72rem;height:.72rem;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,var(--accent-2),var(--accent));
+  box-shadow:0 0 0 3px rgba(227,160,8,.18);
+}
+.menu{display:flex;align-items:center;gap:.15rem;list-style:none;margin:0;padding:0;}
+.menu a{
+  display:block;padding:.5rem .72rem;border-radius:9px;color:var(--ink);
+  font-size:.94rem;font-weight:600;
+}
+.menu a:hover,.menu a:focus{background:#eaf3fb;color:var(--brand);text-decoration:none;}
+.menu a.active{background:var(--brand);color:#fff;}
+.burger{
+  display:none;flex-direction:column;justify-content:center;gap:5px;
+  width:44px;height:40px;border:1px solid var(--line);border-radius:10px;
+  background:#fff;cursor:pointer;
+}
+.burger span{display:block;height:2px;width:20px;margin:0 auto;background:var(--brand-3);transition:.25s;}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0;}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.mobile-panel{display:none;}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 82% -10%, rgba(46,123,184,.35), transparent 62%),
+    linear-gradient(160deg,#0e2a42 0%,#17456b 52%,#1f4e79 100%);
+  color:#eaf3fb;
+  padding:3.4rem 0 3rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% -10%;height:70%;
+  background:radial-gradient(closest-side,rgba(227,160,8,.22),transparent);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;position:relative;z-index:1;}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);
+  color:#ffe6a8;font-size:.8rem;font-weight:700;letter-spacing:.4px;
+  padding:.28rem .74rem;border-radius:999px;
+}
+.hero h1{
+  font-size:clamp(1.85rem,4.2vw,2.85rem);
+  line-height:1.25;margin:.85rem 0 .7rem;letter-spacing:.4px;
+}
+.hero h1 em{font-style:normal;color:var(--accent-2);}
+.hero p.lead{color:#c9dcec;font-size:1.02rem;margin:0 0 1.35rem;max-width:34em;}
+.cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-bottom:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.3rem;border-radius:11px;border:1px solid transparent;
+  font-weight:700;font-size:.96rem;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--accent),#f0b429);color:#2a1e00;box-shadow:0 8px 20px rgba(227,160,8,.32);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(227,160,8,.4);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.34);color:#fff;}
+.btn-ghost:hover{background:rgba(255,255,255,.2);text-decoration:none;}
+.trust{display:flex;flex-wrap:wrap;gap:1.4rem;list-style:none;margin:0;padding:0;}
+.trust li{font-size:.86rem;color:#bcd3e6;}
+.trust strong{display:block;font-size:1.3rem;color:#fff;line-height:1.2;}
+
+/* mock chart */
+.mock{
+  background:linear-gradient(180deg,#0b2237,#123terminal);
+  background:linear-gradient(180deg,#0b2237,#123category);
+  background:linear-gradient(180deg,#0b2237,#123category);
+  background:linear-gradient(180deg,#0b2237,#123249);
+  border:1px solid rgba(255,255,255,.16);
+  border-radius:16px;padding:1rem;box-shadow:var(--shadow-lg);
+}
+.mock-head{display:flex;justify-content:space-between;align-items:center;font-size:.8rem;color:#a9c4db;margin-bottom:.5rem;}
+.mock-head b{color:#fff;font-size:.95rem;}
+.pill{background:#16a34a;color:#fff;border-radius:6px;padding:.1rem .45rem;font-size:.72rem;font-weight:700;}
+.pill.down{background:#dc2626;}
+.mock svg{width:100%;height:auto;display:block;border-radius:10px;background:#0d1f30;}
+.mock-foot{display:grid;grid-template-columns:repeat(3,1fr);gap:.5rem;margin-top:.7rem;}
+.mock-foot div{background:rgba(255,255,255,.07);border-radius:9px;padding:.45rem .55rem;font-size:.74rem;color:#a9c4db;}
+.mock-foot span{display:block;color:#fff;font-weight:700;font-size:.95rem;}
+
+/* sections */
+section{padding:3.2rem 0;}
+.sec-head{max-width:760px;margin-bottom:1.9rem;}
+.sec-head .kicker{
+  color:var(--brand-2);font-weight:800;font-size:.82rem;letter-spacing:1.2px;text-transform:uppercase;
+}
+.sec-head h2{font-size:clamp(1.4rem,2.7vw,2rem);margin:.35rem 0 .55rem;line-height:1.3;color:var(--brand-3);}
+.sec-head p{color:var(--muted);margin:0;}
+
+.grid{display:grid;gap:1.15rem;}
+.g3{grid-template-columns:repeat(3,1fr);}
+.g2{grid-template-columns:repeat(2,1fr);}
+.g4{grid-template-columns:repeat(4,1fr);}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:var(--shadow);transition:transform .22s, box-shadow .22s, border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:#c6dcef;}
+.card h3{margin:.2rem 0 .5rem;font-size:1.08rem;color:var(--brand-3);}
+.card p{margin:0;color:var(--muted);font-size:.94rem;}
+.icon{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,#e8f2fb,#d5e8f8);color:var(--brand);font-size:1.2rem;font-weight:800;
+  margin-bottom:.7rem;
+}
+.tagline{font-size:.76rem;font-weight:700;color:var(--accent);letter-spacing:.6px;}
+
+/* feature list with image */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.media-frame{
+  border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow-lg);
+  background:#e8f1f9;
+}
+.media-frame img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;}
+.checklist{list-style:none;padding:0;margin:1.1rem 0 0;}
+.checklist li{
+  position:relative;padding-left:1.9rem;margin-bottom:.62rem;color:var(--muted);font-size:.95rem;
+}
+.checklist li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;
+  width:1.35rem;height:1.35rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--brand-2),var(--brand));color:#fff;
+  display:grid;place-items:center;font-size:.78rem;font-weight:800;
+}
+
+/* tabs / filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem;}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem .9rem;border-radius:999px;font-size:.86rem;font-weight:700;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,78,121,.28);}
+.search-box{display:flex;gap:.5rem;align-items:center;}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.55rem .85rem;font-size:.9rem;
+  width:min(260px,60vw);background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(46,123,184,.15);}
+.empty{color:var(--muted);text-align:center;padding:1.6rem;font-size:.94rem;}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff;box-shadow:var(--shadow);}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem;}
+th,td{padding:.8rem .95rem;text-align:left;border-bottom:1px solid var(--line);}
+thead th{background:#eef5fb;color:var(--brand-3);font-size:.85rem;letter-spacing:.3px;}
+tbody tr:hover{background:#f7fbff;}
+td.num{font-variant-numeric:tabular-nums;font-weight:700;}
+.up{color:#15803d;}
+.down{color:#b91c1c;}
+
+/* steps */
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.step{
+  position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.15rem 1.15rem;box-shadow:var(--shadow);transition:.22s;
+}
+.step:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.step::before{
+  counter-increment:s;content:counter(s);
+  position:absolute;top:-14px;left:1.1rem;
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;font-size:1rem;
+  box-shadow:0 8px 16px rgba(31,78,121,.28);
+}
+.step h3{margin:.75rem 0 .45rem;font-size:1.02rem;color:var(--brand-3);}
+.step p{margin:0;color:var(--muted);font-size:.9rem;}
+
+/* quote / stats band */
+.band{
+  background:linear-gradient(135deg,#123249,#1f4e79 60%,#2a6ba3);
+  color:#e8f2fb;border-radius:18px;padding:2.1rem 1.6rem;box-shadow:var(--shadow-lg);
+}
+.band h2{color:#fff;margin:.2rem 0 .5rem;font-size:clamp(1.3rem,2.4vw,1.8rem);}
+.band p{color:#bfd6ea;margin:0;}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.5rem;}
+.stat{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:12px;padding:.9rem 1rem;}
+.stat b{display:block;font-size:1.55rem;color:#ffd166;line-height:1.25;font-variant-numeric:tabular-nums;}
+.stat span{font-size:.82rem;color:#c3d8ea;}
+
+/* article cards */
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:1.15rem;}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;transition:.22s;
+}
+.article:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);}
+.article img{width:100%;aspect-ratio:16/9;object-fit:cover;background:#e7f0f8;}
+.article-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1;}
+.article-body h3{font-size:1.02rem;margin:0;color:var(--brand-3);line-height:1.45;}
+.article-body p{margin:0;color:var(--muted);font-size:.9rem;flex:1;}
+.meta{font-size:.78rem;color:#8296a8;}
+.actions{display:flex;flex-wrap:wrap;gap:.45rem;align-items:center;margin-top:.35rem;}
+.mini{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.3rem .68rem;font-size:.78rem;font-weight:700;cursor:pointer;transition:.18s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.mini:hover{border-color:var(--brand-2);color:var(--brand);background:#f2f9ff;}
+.mini.liked{background:#e8f7ee;border-color:#9cd9b4;color:#15803d;}
+.mini.saved{background:#fff5dd;border-color:#f0cf7f;color:#8a5b00;}
+
+/* rating box */
+.rate-box{display:flex;align-items:center;gap:.35rem;}
+.rate-box button{
+  border:none;background:none;font-size:1.05rem;cursor:pointer;color:#c8d3de;padding:0 .05rem;line-height:1;transition:.16s;
+}
+.rate-box button:hover,.rate-box button.on{color:var(--accent);transform:scale(1.12);}
+.rate-note{font-size:.78rem;color:var(--muted);margin-left:.35rem;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden;box-shadow:0 3px 12px rgba(20,45,74,.05);}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.1rem;font-weight:700;font-size:.98rem;color:var(--brand-3);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f5faff;}
+.faq-q .arrow{transition:.25s;color:var(--brand-2);font-size:1.1rem;}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;color:var(--muted);font-size:.93rem;}
+.faq-a .inner{padding:0 1.1rem 1.05rem;}
+.faq-item.open .faq-a{max-height:340px;}
+
+/* comment */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.25rem;box-shadow:var(--shadow);}
+.comment-box h3{margin:0 0 .8rem;font-size:1.05rem;color:var(--brand-3);}
+.comment-form{display:grid;gap:.6rem;grid-template-columns:1fr 1fr;}
+.comment-form input,.comment-form textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-size:.92rem;
+  color:var(--ink);background:#fbfdff;
+}
+.comment-form textarea{grid-column:1/-1;min-height:92px;resize:vertical;}
+.comment-form input:focus,.comment-form textarea:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(46,123,184,.14);}
+.comment-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.7rem;}
+.comment-list li{background:#f7fbff;border:1px solid var(--line);border-radius:10px;padding:.75rem .9rem;font-size:.9rem;}
+.comment-list b{color:var(--brand);font-size:.86rem;}
+.comment-list span{color:#8a9aab;font-size:.78rem;margin-left:.4rem;}
+
+/* footer */
+footer{
+  background:linear-gradient(180deg,#0e2a42,#0a1f31);
+  color:#b6cbdd;padding:2.6rem 0 1.4rem;margin-top:1rem;
+}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem;}
+footer a{color:#b6cbdd;font-size:.9rem;}
+footer a:hover{color:#ffd166;}
+.foot-note{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;color:#8fa8bd;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;}
+.foot-note p{margin:0;}
+
+/* toast + top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#12283c;color:#fff;padding:.7rem 1.15rem;border-radius:10px;font-size:.9rem;
+  box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transition:.28s;z-index:99;
+  border:1px solid rgba(255,255,255,.16);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow-lg);cursor:pointer;opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand);color:#fff;}
+
+/* responsive */
+@media (max-width:1024px){
+  .g4,.steps,.stats{grid-template-columns:repeat(2,1fr);}
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem;}
+  .articles{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .menu{display:none;}
+  .burger{display:flex;}
+  .mobile-panel{
+    display:block;border-top:1px solid var(--line);background:#fff;
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+  }
+  .mobile-panel.open{max-height:420px;}
+  .mobile-panel ul{list-style:none;margin:0;padding:.5rem 1.1rem 1rem;display:grid;gap:.15rem;}
+  .mobile-panel a{display:block;padding:.65rem .7rem;border-radius:9px;color:var(--ink);font-weight:600;font-size:.96rem;}
+  .mobile-panel a:hover{background:#eaf3fb;text-decoration:none;}
+  .g3,.g2,.articles,.steps,.stats,.foot-grid,.split{grid-template-columns:1fr;}
+  section{padding:2.4rem 0;}
+  .hero{padding:2.4rem 0 2.2rem;}
+  .comment-form{grid-template-columns:1fr;}
+  .toolbar{flex-direction:column;align-items:stretch;}
+  .search-box input{width:100%;}
+  .plan p{font-size:.95rem;}
+}
+@media (max-width:420px){
+  .logo{font-size:1rem;}
+  .stats{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"在线mt4免费",
+  "url":"https://www.example.com/",
+  "description":"在线mt4免费提供免下载网页版MT4体验，支持实时行情、模拟交易、技术指标与图表分析。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.example.com/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"在线mt4免费",
+    "url":"https://www.example.com/"
+  },
+  "dateModified":"2026-12-03"
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="在线mt4免费 首页"><span class="dot" aria-hidden="true"></span>在线mt4免费</a>
+    <nav aria-label="主导航">
+      <ul class="menu" id="desktopMenu">
+        <li><a href="#platform" class="active">平台概览</a></li>
+        <li><a href="#features">核心功能</a></li>
+        <li><a href="#market">实时行情</a></li>
+        <li><a href="#start">开户步骤</a></li>
+        <li><a href="#insights">学习专栏</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mobilePanel">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <div class="mobile-panel" id="mobilePanel">
+    <ul>
+      <li><a href="#platform">平台概览</a></li>
+      <li><a href="#features">核心功能</a></li>
+      <li><a href="#market">实时行情</a></li>
+      <li><a href="#start">开户步骤</a></li>
+      <li><a href="#insights">学习专栏</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">● 无需下载 · 浏览器直达 · 免费体验</span>
+      <h1 id="hero-title">在线mt4免费，让图表分析<em>零门槛</em>开始</h1>
+      <p class="lead">打开浏览器即可进入模拟交易环境，实时查看外汇、黄金与指数报价，用熟悉的MT4界面练习下单、设置止损与添加技术指标。在线mt4免费方案不占用本地存储，适合想系统了解交易逻辑的新手与需要随时复盘的进阶用户。</p>
+      <div class="cta-row">
+        <a href="#start" class="btn btn-primary">立即进入体验 →</a>
+        <a href="#market" class="btn btn-ghost">查看今日行情</a>
+      </div>
+      <ul class="trust">
+        <li><strong>12 类</strong>主流交易品种</li>
+        <li><strong>0 元</strong>模拟账户开通成本</li>
+        <li><strong>30+</strong>常用技术指标</li>
+      </ul>
+    </div>
+    <div class="mock" aria-hidden="true">
+      <div class="mock-head">
+        <b>XAU/USD · 黄金现货</b>
+        <span class="pill">+0.86%</span>
+      </div>
+      <svg viewBox="0 0 420 200" role="img" aria-label="黄金现货价格走势示意图">
+        <defs>
+          <linearGradient id="g1" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#2e7bb8" stop-opacity=".55"/>
+            <stop offset="100%" stop-color="#2e7bb8" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <g stroke="#1d3d57" stroke-width="1">
+          <line x1="0" y1="45" x2="420" y2="45"/><line x1="0" y1="95" x2="420" y2="95"/>
+          <line x1="0" y1="145" x2="420" y2="145"/>
+        </g>
+        <path d="M0,150 L40,138 L80,148 L120,120 L160,126 L200,98 L240,108 L280,80 L320,88 L360,58 L400,66 L420,52 L420,200 L0,200 Z" fill="url(#g1)"/>
+        <path d="M0,150 L40,138 L80,148 L120,120 L160,126 L200,98 L240,108 L280,80 L320,88 L360,58 L400,66 L420,52" fill="none" stroke="#8fd1ff" stroke-width="2.4" stroke-linejoin="round"/>
+        <circle cx="280" cy="80" r="4" fill="#ffd166"/>
+        <circle cx="420" cy="52" r="4" fill="#ffd166"/>
+      </svg>
+      <div class="mock-foot">
+        <div>买价<span>4 628.40</span></div>
+        <div>卖价<span>4 628.90</span></div>
+        <div>点差<span>0.50</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PLATFORM OVERVIEW -->
+<section id="platform" aria-labelledby="platform-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Platform Overview</div>
+      <h2 id="platform-title">为什么选择在线mt4免费体验</h2>
+      <p>传统桌面终端需要下载安装、逐个配置数据源，而在线mt4免费版本把行情、图表、下单与账户管理集中在一个网页窗口。对刚接触交易的新手来说，它降低了设备配置与安装成本；对需要临时查看盘面的用户来说，任何一台电脑都能快速登录继续工作。</p>
+    </div>
+
+    <div class="grid g3">
+      <article class="card">
+        <div class="icon" aria-hidden="true">⚡</div>
+        <div class="tagline">免安装</div>
+        <h3>浏览器即开即用</h3>
+        <p>不写注册表、不占磁盘空间，打开链接输入模拟账号即可进入行情界面。换电脑、换系统都能获得一致的操作体验，减少等待安装包下载的时间成本。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">📈</div>
+        <div class="tagline">图表同步</div>
+        <h3>熟悉的图表与指标</h3>
+        <p>在线mt4免费保留经典的多周期切换、十字光标与指标叠加能力，均线、MACD、RSI、布林带可自由组合，便于观察趋势与震荡区间的结构变化。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🛡️</div>
+        <div class="tagline">模拟无忧</div>
+        <h3>虚拟资金演练</h3>
+        <p>以虚拟资金完成建仓、加仓、平仓与止损设置，完整走一遍订单流程。错误留在模拟环境，经验带进真实交易，这是免费MT4模拟账户最核心的价值。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">🌍</div>
+        <div class="tagline">多品种</div>
+        <h3>外汇与贵金属全覆盖</h3>
+        <p>主流货币对、黄金白银、原油与指数合约集中在一个交易品种窗口内，用同一套图表逻辑对比不同市场的波动节奏，减少多平台切换的认知负担。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">⏱️</div>
+        <div class="tagline">多周期</div>
+        <h3>分钟到月线的连续视图</h3>
+        <p>从1分钟到月线自由切换，做短线可以放大细节，做波段可以观察周线位置。页面版在线mt4在切周期时保持指标参数，复盘效率更高。</p>
+      </article>
+      <article class="card">
+        <div class="icon" aria-hidden="true">📱</div>
+        <div class="tagline">自适应</div>
+        <h3>手机平板同样顺手</h3>
+        <p>界面按屏幕比例伸缩，窄屏下自动收起侧栏，行情列表与操作按钮重新排列。通勤路上查看持仓浮盈亏，回到电脑继续深度分析，数据无缝衔接。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES SPLIT -->
+<section id="features" aria-labelledby="features-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap split">
+    <div class="media-frame">
+      <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80" alt="在线mt4免费网页版图表界面：交易者在电脑前分析外汇与黄金K线走势" loading="lazy" width="1200" height="750">
+    </div>
+    <div>
+      <div class="sec-head" style="margin-bottom:.8rem;">
+        <div class="kicker">Core Capabilities</div>
+        <h2 id="features-title">在线mt4免费的核心功能拆解</h2>
+      </div>
+      <p style="color:var(--muted);margin:0;">网页版的核心优势不是把桌面端简单搬上去，而是围绕“看懂盘面”与“练熟操作”重新组织交互。以下功能是我们在日常使用中验证过的高频模块。</p>
+      <ul class="checklist">
+        <li><strong>一键自选品种：</strong>把常看的货币对与黄金加入观察列表，报价变动用颜色区分，涨跌一眼可辨。</li>
+        <li><strong>点位与止损拖动：</strong>在图表上直接拖动止损线与止盈线，系统自动换算点数与预估盈亏。</li>
+        <li><strong>指标模板保存：</strong>常用均线组合与布林带配置可保存为模板，下次登录一键还原。</li>
+        <li><strong>历史数据回看：</strong>支持向前追溯数月的K线数据，用于回测某段行情中的入场逻辑是否成立。</li>
+        <li><strong>账户风险提示：</strong>保证金占用比例、可用预付款与浮动盈亏集中显示，避免重仓后才发现风险敞口过大。</li>
+        <li><strong>操作日志记录：</strong>每一笔模拟下单都会留痕，方便事后对照当时的判断与结果。</li>
+      </ul>
+      <div class="cta-row" style="margin-top:1.4rem;margin-bottom:0;">
+        <button class="btn btn-primary" id="copyLink" type="button">复制本页链接</button>
+        <button class="btn btn-ghost" type="button" id="topUpBtn" style="border-color:var(--line);color:var(--brand);background:#eef5fb;">模拟入金提示</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARKET -->
+<section id="market" aria-labelledby="market-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Market Snapshot</div>
+      <h2 id="market-title">今日行情速览与技术观察</h2>
+      <p>下面是我们对主要交易品种的报价与技术面观察，数据为演示用途，用于说明在线mt4免费界面中的信息组织方式。点击标签可以筛选你想关注的品种类别。</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="chips" id="chips" role="tablist" aria-label="品种筛选">
+        <button class="chip active" data-cat="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" data-cat="fx" role="tab" aria-selected="false">外汇货币对</button>
+        <button class="chip" data-cat="metal" role="tab" aria-selected="false">贵金属</button>
+        <button class="chip" data-cat="index" role="tab" aria-selected="false">指数合约</button>
+        <button class="chip" data-cat="energy" role="tab" aria-selected="false">能源</button>
+      </div>
+      <div class="search-box">
+        <label for="marketSearch" style="font-size:.85rem;color:var(--muted);font-weight:700;">搜索品种</label>
+        <input id="marketSearch" type="search" placeholder="如：黄金、EUR、布伦特" aria-label="搜索交易品种">
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table id="marketTable">
+        <caption class="sr-only" style="position:absolute;left:-9999px;">在线mt4免费平台主要交易品种报价与观察</caption>
+        <thead>
+          <tr><th>品种</th><th>类别</th><th>最新价</th><th>日内涨跌</th><th>技术观察</th></tr>
+        </thead>
+        <tbody>
+          <tr data-cat="fx">
+            <td>EUR/USD 欧元美元</td><td>外汇</td><td class="num">1.084 2</td><td class="num up">+0.32%</td>
+            <td>日线在均线附近震荡，短线关注前高回踩情况。</td>
+          </tr>
+          <tr data-cat="fx">
+            <td>GBP/USD 英镑美元</td><td>外汇</td><td class="num">1.263 7</td><td class="num down">-0.18%</td>
+            <td>四小时布林带收口，等待方向选择，不宜追单。</td>
+          </tr>
+          <tr data-cat="fx">
+            <td>USD/JPY 美元日元</td><td>外汇</td><td class="num">148.62</td><td class="num up">+0.44%</td>
+            <td>周线仍处上升通道，短线指标进入中性区域。</td>
+          </tr>
+          <tr data-cat="metal">
+            <td>XAU/USD 黄金现货</td><td>贵金属</td><td class="num">4 628.40</td><td class="num up">+0.86%</td>
+            <td>突破短期整理平台，成交量放大，趋势偏强。</td>
+          </tr>
+          <tr data-cat="metal">
+            <td>XAG/USD 白银现货</td><td>贵金属</td><td class="num">31.85</td><td class="num up">+0.51%</td>
+            <td>跟随黄金节奏，波动幅度更大，注意仓位控制。</td>
+          </tr>
+          <tr data-cat="index">
+            <td>US30 道琼斯指数</td><td>指数</td><td class="num">43 218.6</td><td class="num down">-0.24%</td>
+            <td>高位横盘，多空分界清晰，适合观察突破交易。</td>
+          </tr>
+          <tr data-cat="index">
+            <td>GER40 德国指数</td><td>指数</td><td class="num">18 942.0</td><td class="num up">+0.37%</td>
+            <td>日线站稳中期均线，回调或提供低吸观察点。</td>
+          </tr>
+          <tr data-cat="energy">
+            <td>UKOIL 布伦特原油</td><td>能源</td><td class="num">78.46</td><td class="num up">+1.12%</td>
+            <td>消息面推动反弹，振幅收敛后关注方向延续性。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p id="marketEmpty" class="empty" hidden>没有匹配的品种，试试换个关键词，例如“黄金”或“USD”。</p>
+
+    <div class="band" style="margin-top:1.8rem;">
+      <div style="display:grid;grid-template-columns:1.3fr 1fr;gap:1.4rem;align-items:center;" class="band-inner">
+        <div>
+          <div class="kicker" style="color:#ffd166;">Live Practice</div>
+          <h2>用模拟账户把技术观察变为可复盘的记录</h2>
+          <p>行情分析只有落到具体操作才有意义。在线mt4免费提供的模拟环境，可以把你对黄金突破、英镑收口、指数横盘的判断逐条记录下来，再看看三小时后结果是否与预期一致。长期积累，你会发现自己更容易识别哪些形态值得出手。</p>
+        </div>
+        <div>
+          <div class="stats" style="grid-template-columns:1fr 1fr;margin-top:0;">
+            <div class="stat"><b>1:100</b><span>常见模拟杠杆设置</span></div>
+            <div class="stat"><b>50 000</b><span>常见模拟账户虚拟资金</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- START STEPS -->
+<section id="start" aria-labelledby="start-title" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Getting Started</div>
+      <h2 id="start-title">四步开启在线mt4免费模拟交易</h2>
+      <p>整个流程不需要支付任何费用，也不需要先学习复杂的软件设置。按照下面的顺序，通常在十分钟内就能完成一次完整的模拟下单练习。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>创建模拟账户</h3>
+        <p>填写基础信息选择虚拟资金规模与杠杆，系统会生成一组只用于模拟环境的账号与初始密码。</p>
+      </article>
+      <article class="step">
+        <h3>熟悉界面布局</h3>
+        <p>左侧是行情列表，中间是主图表区，右侧与底部是下单面板和账户信息。先不做交易，单纯认一遍按钮位置。</p>
+      </article>
+      <article class="step">
+        <h3>试下第一笔订单</h3>
+        <p>选择波动较平缓的货币对，用较小手数开仓，随后设置止损。观察浮盈亏如何随报价变动，这是最直观的一课。</p>
+      </article>
+      <article class="step">
+        <h3>写复盘笔记</h3>
+        <p>把入场理由、止损位置与最终结果写下来。对比三五次记录，就能看出自己的操作中反复出现哪些习惯性问题。</p>
+      </article>
+    </div>
+
+    <div class="grid g2" style="margin-top:1.6rem;">
+      <article class="card">
+        <h3>第一次使用时的建议</h3>
+        <p>先固定一个交易品种，不要同时盯十几个。选一个你熟悉的货币对或黄金，用两三天时间观察它不同时段的表现，记录波动最大与最小的时段。熟悉节奏之后，再加入第二个品种，比一开始就广撒网更容易建立判断能力。</p>
+      </article>
+      <article class="card">
+        <h3>风险管理的基础认知</h3>
+        <p>设置止损不是限制收益，而是把单次亏损控制在你能够承受的范围内。建议每次交易前先确定“最坏情况下愿意亏多少”，再决定手数。在线mt4免费的模拟环境里可以放心测试不同的止损距离，找到适合自己的节奏。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- INSIGHTS -->
+<section id="insights" aria-labelledby="insights-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">Learning Column</div>
+      <h2 id="insights-title">在线mt4免费学习专栏</h2>
+      <p>挑选六篇与平台使用和基础分析相关的短文，点击“点赞”或“收藏”可以记录你的阅读进度，方便下次回到这里继续。</p>
+    </div>
+
+    <div class="articles" id="articleList">
+      <article class="article" data-tag="新手">
+        <img src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=900&q=80" alt="在线mt4免费新手操作教学：K线图与入场点位标注" loading="lazy" width="900" height="506">
+        <div class="article-body">
+          <div class="meta">新手入门 · 阅读约 6 分钟</div>
+          <h3>第一次登录在线mt4免费，先做这三件事</h3>
+          <p>换周期、加均线、下一笔小单，是熟悉平台最快的路径。本文把界面拆成几个区块，告诉每个区块的信息该怎样读。</p>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="34" aria-label="点赞这篇文章">👍 <span class="n">34</span></button>
+            <button class="mini save" type="button" aria-label="收藏这篇文章">☆ 收藏</button>
+            <button class="mini rate-trigger" type="button">评分</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-tag="指标">
+        <img src="https://images.unsplash.com/photo-1642790106117-e829e14a795f?auto=format&fit=crop&w=900&q=80" alt="在线mt4免费技术指标教学：均线与MACD叠加的图表分析" loading="lazy" width="900" height="506">
+        <div class="article-body">
+          <div class="meta">技术指标 · 阅读约 7 分钟</div>
+          <h3>均线与MACD：两条线配合看趋势转折</h3>
+          <p>指标不是越多越好。本文用一组最经典的搭配，说明如何在网页版MT4里设置参数、观察背离，并避免过度拟合。</p>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="51" aria-label="点赞这篇文章">👍 <span class="n">51</span></button>
+            <button class="mini save" type="button" aria-label="收藏这篇文章">☆ 收藏</button>
+            <button class="mini rate-trigger" type="button">评分</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-tag="黄金">
+        <img src="https://images.unsplash.com/photo-1610375461246-83df859d849d?auto=format&fit=crop&w=900&q=80" alt="黄金现货品种介绍：在线mt4免费平台中的贵金属交易规律" loading="lazy" width="900" height="506">
+        <div class="article-body">
+          <div class="meta">品种解析 · 阅读约 5 分钟</div>
+          <h3>黄金波动大，止损应该怎么放</h3>
+          <p>黄金日均波幅通常高于货币对，止损过窄容易被扫、过宽又影响盈亏比。文中给出三种常见的止损定位思路。</p>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="42" aria-label="点赞这篇文章">👍 <span class="n">42</span></button>
+            <button class="mini save" type="button" aria-label="收藏这篇文章">☆ 收藏</button>
+            <button class="mini rate-trigger" type="button">评分</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-tag="新手">
+        <img src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=900&q=80" alt="模拟交易账户使用说明：在线mt4免费网页端的下单面板" loading="lazy" width="900" height="506">
+        <div class="article-body">
+          <div class="meta">账户设置 · 阅读约 4 分钟</div>
+          <h3>模拟账户的杠杆与手数，新手常犯的三个错</h3>
+          <p>杠杆调得过高、手数与资金不匹配、忘记设置止损，是模拟阶段最常见的三个问题。理解它们的后果，比背参数更重要。</p>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="29" aria-label="点赞这篇文章">👍 <span class="n">29</span></button>
+            <button class="mini save" type="button" aria-label="收藏这篇文章">☆ 收藏</button>
+            <button class="mini rate-trigger" type="button">评分</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-tag="指标">
+        <img src="https://images.unsplash.com/photo-1559526324-4b87b5e36e44?auto=format&fit=crop&w=900&q=80" alt="多周期分析入门：在线mt4免费网页版同时查看周线与四小时图" loading="lazy" width="900" height="506">
+        <div class="article-body">
+          <div class="meta">分析方法 · 阅读约 8 分钟</div>
+          <h3>从周线到十五分钟：多周期定位入场点</h3>
+          <p>大周期定方向、小周期找位置，是被广泛使用的思路。本文讲清楚在网页端切换周期时，该重点看哪些信息。</p>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="37" aria-label="点赞这篇文章">👍 <span class="n">37</span></button>
+            <button class="mini save" type="button" aria-label="收藏这篇文章">☆ 收藏</button>
+            <button class="mini rate-trigger" type="button">评分</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="article" data-tag="黄金">
+        <img src="https://images.unsplash.com/photo-1535320903710-d993d3d77d29?auto=format&fit=crop&w=900&q=80" alt="复盘方法教学：交易者在笔记本上记录在线mt4免费的模拟交易结果" loading="lazy" width="900" height="506">
+        <div class="article-body">
+          <div class="meta">交易习惯 · 阅读约 5 分钟</div>
+          <h3>模拟交易也能复盘：记录表格的四个字段</h3>
+          <p>品种、理由、止损、结果，四个字段足够支撑一次简单复盘。坚持记录两周，你对自身操作的认知会明显提升。</p>
+          <div class="actions">
+            <button class="mini like" type="button" data-count="26" aria-label="点赞这篇文章">👍 <span class="n">26</span></button>
+            <button class="mini save" type="button" aria-label="收藏这篇文章">☆ 收藏</button>
+            <button class="mini rate-trigger" type="button">评分</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="rate-box" id="rateBox" style="margin-top:1.2rem;">
+      <span style="font-size:.88rem;color:var(--muted);font-weight:700;">为专栏内容打分：</span>
+      <button type="button" data-star="1" aria-label="1星">★</button>
+      <button type="button" data-star="2" aria-label="2星">★</button>
+      <button type="button" data-star="3" aria-label="3星">★</button>
+      <button type="button" data-star="4" aria-label="4星">★</button>
+      <button type="button" data-star="5" aria-label="5星">★</button>
+      <span class="rate-note" id="rateNote">尚未评分</span>
+    </div>
+
+    <!-- comment -->
+    <div class="comment-box" style="margin-top:1.8rem;">
+      <h3>读者讨论</h3>
+      <form class="comment-form" id="commentForm">
+        <input type="text" id="cName" placeholder="你的昵称" aria-label="昵称" required>
+        <input type="email" id="cMail" placeholder="邮箱（不会公开展示）" aria-label="邮箱">
+        <textarea id="cText" placeholder="说说你在在线mt4免费平台上的使用体验或疑问…" aria-label="评论内容" required></textarea>
+        <div style="grid-column:1/-1;display:flex;gap:.6rem;align-items:center;flex-wrap:wrap;">
+          <button class="btn btn-primary" type="submit" style="padding:.6rem 1.2rem;">发布评论</button>
+          <span style="font-size:.8rem;color:var(--muted);">评论会即时显示在下方列表中</span>
+        </div>
+      </form>
+      <ul class="comment-list" id="commentList">
+        <li><b>老徐说盘</b><span>2026-12-01 09:42</span><br>之前一直用桌面端，换到网页版体验之后觉得看黄金四小时图挺顺手的，切换周期不会掉指标。</li>
+        <li><b>小满同学</b><span>2026-12-02 14:18</span><br>模拟账户练了一周，最大的收获是养成了先设止损再开单的习惯，这个真的受益。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" aria-labelledby="faq-title" style="background:#fff;border-top:1px solid var(--line);">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="kicker">FAQ</div>
+      <h2 id="faq-title">关于在线mt4免费，大家最常问的问题</h2>
+      <p>点击问题即可展开答案。如果你还有其他疑问，可以在上面的读者讨论区留言，我们会整理后补充进来。</p>
+    </div>
+
+    <div id="faqList">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">在线mt4免费真的完全不收费吗？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="inner">模拟账户的创建与使用不产生费用，虚拟资金也不涉及真实转账。需要说明的是，模拟环境展示的报价与点差用于演示和学习，不能直接等同于真实交易账户的成交条件。等你熟悉操作后，可以再根据自身情况决定是否进一步了解真实账户的规则。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">网页版MT4和桌面版有什么区别？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="inner">桌面端支持更复杂的自定义指标与自动交易脚本，网页版更强调快速访问与跨设备使用。对绝大多数以手动下单、看图分析为主的用户来说，在线mt4免费的功能已经覆盖常用场景：多周期图表、主流指标、订单管理与账户信息展示。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">模拟交易的资金和真实交易什么关系？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="inner">模拟资金是完全虚拟的数字，盈亏都不会影响你的真实资金。它的意义在于提供一个低成本试错空间，让你在没有资金压力的情况下熟悉订单流程、测试策略思路、观察自己的心理反应。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">手机上使用网页版会不会操作不便？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="inner">页面针对窄屏做了布局重排，导航会折叠为菜单按钮，行情表格支持横向滚动，下单按钮与输入框尺寸都按触控进行了放大。查看持仓、确认价格与快速平仓等操作在手机上完成没有问题。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">新手应该先学指标还是先学下单？<span class="arrow" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div class="inner">建议先熟悉完整的下单流程，包括开仓、修改止损、平仓，再逐步加入指标学习。因为只有先知道一笔交易从进入到结束的全过程，你才能理解指标在哪个环节真正起作用，也更容易理解风险控制的必要性。</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>在线mt4免费</h4>
+        <p style="font-size:.9rem;color:#a9c1d6;margin:0;">一个专注于帮助用户零成本熟悉MT4操作、学习图表分析与建立交易习惯的在线平台。所有报价与账户数据均为演示用途，不构成任何投资建议。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#platform">平台概览</a></li>
+          <li><a href="#features">核心功能</a></li>
+          <li><a href="#market">实时行情</a></li>
+          <li><a href="#start">开户步骤</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>学习资源</h4>
+        <ul>
+          <li><a href="#insights">学习专栏</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#insights">指标入门</a></li>
+          <li><a href="#insights">复盘方法</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>风险提示</h4>
+        <ul>
+          <li><a href="#faq">模拟与真实的差异</a></li>
+          <li><a href="#faq">杠杆风险说明</a></li>
+          <li><a href="#faq">止损设置建议</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-note">
+      <p>© 2026 在线mt4免费 · 内容最后更新：2026年12月3日</p>
+      <p>本页为演示站点，行情数据与评论内容仅作示例使用。</p>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var burger = document.getElementById('burger');
+  var panel = document.getElementById('mobilePanel');
+  burger.addEventListener('click', function(){
+    var open = panel.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  panel.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      panel.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- nav active on scroll ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#desktopMenu a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function setActive(){
+    var pos = window.scrollY + 120, current = sections[0];
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', setActive, {passive:true});
+  setActive();
+
+  /* ---------- market filter ---------- */
+  var chips = document.querySelectorAll('#chips .chip');
+  var rows = Array.prototype.slice.call(document.querySelectorAll('#marketTable tbody tr'));
+  var search = document.getElementById('marketSearch');
+  var empty = document.getElementById('marketEmpty');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    rows.forEach(function(r){
+      var catOk = activeCat === 'all' || r.dataset.cat === activeCat;
+      var textOk = !q || r.textContent.toLowerCase().indexOf(q) > -1;
+      var ok = catOk && textOk;
+      r.style.display = ok ? '' : 'none';
+      if(ok) shown++;
+    });
+    empty.hidden = shown > 0;
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){
+        x.classList.remove('active');
+        x.setAttribute('aria-selected','false');
+      });
+      c.classList.add('active');
+      c.setAttribute('aria-selected','true');
+      activeCat = c.dataset.cat;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* ---------- like / save ---------- */
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var n = btn.querySelector('.n');
+      var cur = parseInt(btn.dataset.count, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        cur -= 1;
+        n.textContent = cur;
+        toast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        cur += 1;
+        n.textContent = cur;
+        toast('感谢点赞，已记录 +1');
+      }
+      btn.dataset.count = cur;
+    });
+  });
+
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? '已加入收藏夹' : '已从收藏夹移除');
+    });
+  });
+
+  document.querySelectorAll('.rate-trigger').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      document.getElementById('rateBox').scrollIntoView({behavior:'smooth', block:'center'});
+      toast('请在下方为专栏内容打分');
+    });
+  });
+
+  /* ---------- rating ---------- */
+  var stars = document.querySelectorAll('#rateBox button');
+  var rateNote = document.getElementById('rateNote');
+  var rating = 0;
+  function paint(n){
+    stars.forEach(function(s, i){ s.classList.toggle('on', i < n); });
+  }
+  stars.forEach(function(s){
+    s.addEventListener('click', function(){
+      rating = parseInt(s.dataset.star, 10);
+      paint(rating);
+      rateNote.textContent = '已评分 ' + rating + '.0 / 5';
+      toast('感谢你的评分：' + rating + ' 星');
+    });
+    s.addEventListener('mouseenter', function(){
+      paint(parseInt(s.dataset.star, 10));
+    });
+  });
+  document.getElementById('rateBox').addEventListener('mouseleave', function(){ paint(rating); });
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- comments ---------- */
+  var form = document.getElementById('commentForm');
+  var list = document.getElementById('commentList');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('cName').value.trim() || '匿名用户';
+    var text = document.getElementById('cText').value.trim();
+    if(!text){ return; }
+    var li = document.createElement('li');
+    var now = new Date();
+    var pad = function(x){ return x < 10 ? '0' + x : x; };
+    var stamp = now.getFullYear() + '-' + pad(now.getMonth()+1) + '-' + pad(now.getDate()) + ' ' + pad(now.getHours()) + ':' + pad(now.getMinutes());
+    li.innerHTML = '<b></b><span>' + stamp + '</span><br>';
+    li.querySelector('b').textContent = name;
+    li.appendChild(document.createTextNode(text));
+    list.prepend(li);
+    form.reset();
+    toast('评论已发布');
+  });
+
+  /* ---------- copy link ---------- */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        toast('页面链接已复制到剪贴板');
+      }, function(){
+        toast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      toast('当前环境不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- mock deposit tip ---------- */
+  var topUpBtn = document.getElementById('topUpBtn');
+  topUpBtn.addEventListener('click', function(){
+    toast('演示环境不涉及真实入金，模拟资金可自由设置');
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
